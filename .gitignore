@@ -1,0 +1,27 @@
+# Terraform generated files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+
+# Sensitive files
+*.pem
+*.key
+*.crt
+*.json
+
+# Google Cloud credentials
+.gcloud/
+credentials.json
+application_default_credentials.json
+
+# SSH
+.ssh/
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
